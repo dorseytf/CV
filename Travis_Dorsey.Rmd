@@ -86,8 +86,9 @@ tribble(
   detailed_entries(Degree, Year, Institution, Where, `Relevant Coursework`)
 ```
 
-# Skills
+# Skills & Interests
 
-**Programming** R, SQL, PowerBI, Tableau, XGBoost, Keras  
-**Statistics** OLS, GLM, VAR, Difference-in-Difference, Forecasting, ARIMA  
-**Languages** *Native*: English, *Fluent*: Mandarin Chinese, *Intermediate*: Taiwanese
+**Technologies** R, SQL, Python, Snowflake, PowerBI, Tableau, Excel  
+**Analytical** OLS, GLM, VAR, XGBoost, RandomForest, Keras, Tensorflow, Difference-in-Difference, Forecasting, ARIMA
+**Skills** Team leadership, Product Ownership, Cross-functional collaboration, Hiring, Stakeholder communication
+**Languages** English (*Native*), Mandarin Chinese (*Fluent*), Taiwanese(*Intermediate*)
